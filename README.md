@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3f26c630-cb23-4f5b-9458-631d2a329403" width="100%" alt="Mightyiest" />
+ 
+<img width="100%" alt="Mightyiest" src="https://github.com/user-attachments/assets/2fb16bb1-fa17-4864-a375-62cc3cc38d22" />
+
+  
 </p>
 
 <h1 align="center">Mightyiest</h1>
